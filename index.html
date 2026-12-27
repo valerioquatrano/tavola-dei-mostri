@@ -269,7 +269,19 @@ async function livello(i){esci();const tk=SCENA;liv=i;salvaLiv();schermata='gioc
  mettiMostri(l.m);pezzi=[nuovoPezzo(formaCibo('',l.f))];
  if(l.prima){for(const L of l.prima)pezzi=taglia(pezzi,L);separa(pezzi,l.f==='quadrato'?14:22);}
  await siedono(prima,tk);
+ if(MOSTRA.has(liv)&&!localStorage.getItem('mostri-visto-'+liv)){localStorage.setItem('mostri-visto-'+liv,'1');await mostraCome(tk);if(tk!==SCENA)return;}
  attivo=true;di(CONS[liv],tk);}
+
+// livelli 10 e 11 (Valerio 27/12/2026: «devi farglielo vedere prima», «devi farglielo proprio vedere tu»): la mano fa tutti i tagli, poi il cibo torna intero
+const MOSTRA=new Set([9,10]); // la prima volta, e di nuovo quando sbaglia
+async function mostraCome(tk){const l=lvl(),KN=2.76,manico=(x,y)=>({x:x+176,y:y-74});
+ await di(SP_TUT[6],tk);
+ for(const tg of l.tagli){const L=Array.isArray(tg)?tg[0]:tg;
+  const[p,q]=corda(formaCibo('',l.f),L).map(c=>[CX+c[0],CY+c[1]*K]).sort((u,v)=>u[1]-v[1]),d=Math.hypot(q[0]-p[0],q[1]-p[1]),ex=(q[0]-p[0])/d*30,ey=(q[1]-p[1])/d*30,a=[p[0]-ex,p[1]-ey],b=[q[0]+ex,q[1]+ey];
+  manoP={...manico(...a),giu:false};coltelloP={x:a[0],y:a[1],a:KN};await aspetta(.5,tk);manoP.giu=true;await aspetta(.3,tk);
+  await muovi(1.2,t=>{const x=lerp(a[0],b[0],t),y=lerp(a[1],b[1],t);coltelloP={x,y,a:KN};Object.assign(manoP,manico(x,y));linea=[a,[x,y]]},E.io,tk);
+  manoP.giu=false;suono('taglio');linea=null;pezzi=taglia(pezzi,L);await separa(pezzi,14);}
+ manoP=null;coltelloP=null;await aspetta(1.2,tk);pezzi=[nuovoPezzo(formaCibo('',l.f))];await di(SP_TUT[9],tk);}
 
 // la mano va da un pezzo al suo posto, due volte; si ferma appena il bambino tocca
 async function mostraTrascina(tk){const s=posti[0],z=pezzi.find(z=>!z.fermo&&stessa(s.p,z.poly));if(!z)return;
@@ -302,7 +314,7 @@ async function fendente(a,b){const tk=SCENA;const A=piano(...a),B=piano(...b);co
  const ok=giusto(L);
  if(!ok&&fattaL.some(x=>Math.abs(x.nx*L.nx+x.ny*L.ny)>ANG&&Math.abs(x.c-L.c*Math.sign(x.nx*L.nx+x.ny*L.ny))<TOL))return; // ripassa su un taglio già fatto
  attivo=false;suono('taglio',.9);
- if(!ok){await sbaglio(L,tk);return;}
+ if(!ok){await sbaglio(L,tk);if(MOSTRA.has(liv)&&tk===SCENA){attivo=false;fatte=[];fattaL=[];await mostraCome(tk);if(tk!==SCENA)return;attivo=true;di(CONS[liv],tk);}return;}
  fatte.push(ok.k);fattaL.push(ok.L);pezzi.forEach(z=>{z.dx=0;z.dy=0});pezzi=taglia(pezzi,ok.L);await separa(pezzi,13);
  if(fatte.length<lvl().tagli.length){attivo=true;return;}
  await riuscito(tk);}
@@ -516,8 +528,13 @@ async function lascia(z){const tk=SCENA;const c=centro(z.poly.p),px=c[0]+z.dx,py
   errori++;(async()=>{await dettoSbagliato(tk);z.tinta=null;segno=null;m.mood='calmo';await di(ERR[liv][0],tk);})();await aspetta(.6,tk);await va(...z.casa);attivo=true;return;}
  await va(...z.casa);attivo=true;}
 function premio(){schermata='fine';attivo=false;try{localStorage.setItem('mostri-finita','1')}catch(e){}
- const tk=SCENA,prima=chiCe();mettiMostri(4);mostri.forEach(m=>m.mood='festa');siedono(prima,tk);pezzi=[];di(F.fine,tk);$('gioca').style.display='block';
- const b=(window.BADGE||[]).find(x=>x[0]==='mostri');if(b&&window.PREMIAZIONE)window.PREMIAZIONE(b,HOME_URL);}
+ const tk=SCENA,prima=chiCe();mettiMostri(4);mostri.forEach(m=>m.mood='festa');siedono(prima,tk);pezzi=[];const voce=di(F.fine,tk);$('gioca').style.display='block';
+ consegnaSubito(voce,tk);}
+// Valerio 27/12/2026: «perché aspetti un sacco di tempo per dare badge e per far partire il video? … Riduci i tempi»: badge a fine frase, video 3 secondi dopo
+async function consegnaSubito(voce,tk){await voce;
+ if(!window.BADGE)await new Promise(r=>{const s=document.createElement('script');s.src=HOME_URL+'badge.js';s.onload=s.onerror=r;document.head.appendChild(s)});
+ const b=(window.BADGE||[]).find(x=>x[0]==='mostri');if(!b||tk!==SCENA||!window.PREMIAZIONE)return;window.PREMIAZIONE(b,HOME_URL);
+ setTimeout(()=>{if(!window.EJ||!window.EJ.consegnaOra)return;const d=document.getElementById('premio');if(d)d.onclick=()=>{location.href=HOME_URL};window.EJ.consegnaOra()},3000);}
 
 window.PREMIAZIONE = function (b) {
   if (document.getElementById('premio')) return true;

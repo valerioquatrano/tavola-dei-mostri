@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+<!-- Focaccia tonda - vista dall'alto, un poco inclinata. Centro sopra: 200,178. Spessore 38. -->
+<defs>
+<radialGradient id="fo-top" cx="45%" cy="35%" r="70%"><stop offset="0" stop-color="#ffe08a"/><stop offset="0.45" stop-color="#f6b947"/><stop offset="0.85" stop-color="#d98524"/><stop offset="1" stop-color="#b8611a"/></radialGradient>
+<linearGradient id="fo-side" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c46a1c"/><stop offset="1" stop-color="#8a4210"/></linearGradient>
+<radialGradient id="fo-dim" cx="50%" cy="35%" r="60%"><stop offset="0" stop-color="#b8661c"/><stop offset="1" stop-color="#e59a35"/></radialGradient>
+<filter id="fo-b4" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4"/></filter>
+</defs>
+<!-- spessore -->
+<path d="M28 178 L28 216 A172 80 0 0 0 372 216 L372 178 Z" fill="url(#fo-side)" stroke="#6b300c" stroke-width="6" stroke-linejoin="round"/>
+<path d="M42 224 A172 80 0 0 0 358 224" fill="none" stroke="#5e2a0a" stroke-width="5" opacity="0.35"/>
+<!-- sopra -->
+<ellipse cx="200" cy="178" rx="172" ry="80" fill="url(#fo-top)" stroke="#6b300c" stroke-width="6"/>
+<!-- fossette -->
+<g fill="url(#fo-dim)">
+<ellipse cx="120.9" cy="161" rx="15" ry="6.6"/>
+<ellipse cx="168.4" cy="140.6" rx="15" ry="6.2"/>
+<ellipse cx="239.6" cy="137.2" rx="15" ry="6.1"/>
+<ellipse cx="287" cy="157.6" rx="15" ry="6.5"/>
+<ellipse cx="86.1" cy="188.2" rx="15" ry="7.2"/>
+<ellipse cx="152.5" cy="188.2" rx="15" ry="7.2"/>
+<ellipse cx="223.7" cy="184.8" rx="15" ry="7.2"/>
+<ellipse cx="279.1" cy="191.6" rx="15" ry="7.3"/>
+<ellipse cx="323.4" cy="184.8" rx="15" ry="7.2"/>
+<ellipse cx="120.9" cy="217.4" rx="15" ry="7.9"/>
+<ellipse cx="192.1" cy="220.2" rx="15" ry="7.9"/>
+<ellipse cx="263.3" cy="218.8" rx="15" ry="7.9"/>
+<ellipse cx="196.8" cy="163" rx="15" ry="6.7"/>
+</g>
+<!-- rosmarino -->
+<g fill="#3f7a2a" stroke="#244d16" stroke-width="1.5">
+<ellipse cx="131.2" cy="174" rx="9" ry="3.2" transform="rotate(-20 131.2 174)"/>
+<ellipse cx="141.5" cy="171.6" rx="9" ry="3.2" transform="rotate(25 141.5 171.6)"/>
+<ellipse cx="265.4" cy="168.4" rx="9" ry="3.2" transform="rotate(15 265.4 168.4)"/>
+<ellipse cx="275.7" cy="176.4" rx="9" ry="3.2" transform="rotate(-30 275.7 176.4)"/>
+<ellipse cx="200" cy="118" rx="9" ry="3.2" transform="rotate(10 200 118)"/>
+<ellipse cx="93.4" cy="214" rx="9" ry="3.2" transform="rotate(-40 93.4 214)"/>
+<ellipse cx="313.5" cy="214" rx="9" ry="3.2" transform="rotate(35 313.5 214)"/>
+<ellipse cx="213.8" cy="210" rx="9" ry="3.2" transform="rotate(-15 213.8 210)"/>
+<ellipse cx="234.4" cy="146" rx="9" ry="3.2" transform="rotate(50 234.4 146)"/>
+</g>
+<!-- sale -->
+<g fill="#fff" opacity="0.9">
+<rect x="153.6" y="162" width="4" height="4" transform="rotate(30 155.6 164)"/>
+<rect x="222.4" y="150" width="4" height="4" transform="rotate(30 224.4 152)"/>
+<rect x="186.2" y="192.4" width="4" height="4" transform="rotate(30 188.2 194.4)"/>
+<rect x="320.4" y="174" width="4" height="4" transform="rotate(30 322.4 176)"/>
+<rect x="86.5" y="171.6" width="4" height="4" transform="rotate(30 88.5 173.6)"/>
+<rect x="248.2" y="214" width="4" height="4" transform="rotate(30 250.2 216)"/>
+</g>
+<!-- lucido dell'olio -->
+<ellipse cx="125" cy="130" rx="64" ry="12" transform="rotate(-10 125 130)" fill="#fff" opacity="0.4" filter="url(#fo-b4)"/>
+<ellipse cx="104" cy="132" rx="18" ry="5" transform="rotate(-12 104 132)" fill="#fff" opacity="0.85"/>
+<ellipse cx="290" cy="122" rx="22" ry="4" fill="#fff" opacity="0.55"/>
+</svg>

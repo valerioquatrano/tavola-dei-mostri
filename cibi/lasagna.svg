@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+<!-- Lasagna rettangolare - vista dall'alto, un poco inclinata. Centro sopra: 200,166. Spessore 58, strati sul davanti. -->
+<defs>
+<radialGradient id="la-top" cx="45%" cy="35%" r="75%"><stop offset="0" stop-color="#ffd27a"/><stop offset="0.55" stop-color="#eaa23e"/><stop offset="1" stop-color="#c06a1e"/></radialGradient>
+<linearGradient id="la-shade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.25"/><stop offset="1" stop-color="#3a1204" stop-opacity="0.35"/></linearGradient>
+<clipPath id="la-cs"><path d="M17.6 245.8 L17.9 250.4 L20.2 254.4 L24 257.1 L28.8 258 L371.2 258 L376 257.1 L379.8 254.4 L382.1 250.4 L382.4 245.8 L382.4 303.8 L382.1 308.4 L379.8 312.4 L376 315.1 L371.2 316 L28.8 316 L24 315.1 L20.2 312.4 L17.9 308.4 L17.6 303.8 Z"/></clipPath>
+<clipPath id="la-ct"><path d="M371.2 258 L376 257.1 L379.8 254.4 L382.1 250.4 L382.4 245.8 L361.6 86.2 L360.1 81.6 L357.1 77.6 L353.2 74.9 L348.8 74 L51.2 74 L46.8 74.9 L42.9 77.6 L39.9 81.6 L38.4 86.2 L17.6 245.8 L17.9 250.4 L20.2 254.4 L24 257.1 L28.8 258 Z"/></clipPath>
+<filter id="la-b4" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4"/></filter>
+</defs>
+<!-- davanti: strati -->
+<g clip-path="url(#la-cs)">
+<path d="M20 254 L380 254 L380 263.9 L20 263.9 Z" fill="#d98a2e"/><!-- formaggio gratinato -->
+<path d="M20 263.9 L380 263.9 L380 272 L20 272 Z" fill="#f3d27a"/><!-- pasta -->
+<path d="M20 272 L380 272 L380 281.9 L20 281.9 Z" fill="#b4321c"/><!-- ragu -->
+<path d="M20 281.9 L380 281.9 L380 287.5 L20 287.5 Z" fill="#fff1cf"/><!-- besciamella -->
+<path d="M20 287.5 L380 287.5 L380 295.5 L20 295.5 Z" fill="#f3d27a"/><!-- pasta -->
+<path d="M20 295.5 L380 295.5 L380 305.5 L20 305.5 Z" fill="#b4321c"/><!-- ragu -->
+<path d="M20 305.5 L380 305.5 L380 316 L20 316 Z" fill="#efc45f"/><!-- pasta -->
+<path d="M17.6 245.8 L17.9 250.4 L20.2 254.4 L24 257.1 L28.8 258 L371.2 258 L376 257.1 L379.8 254.4 L382.1 250.4 L382.4 245.8 L382.4 303.8 L382.1 308.4 L379.8 312.4 L376 315.1 L371.2 316 L28.8 316 L24 315.1 L20.2 312.4 L17.9 308.4 L17.6 303.8 Z" fill="url(#la-shade)"/>
+</g>
+<path d="M17.6 245.8 L17.9 250.4 L20.2 254.4 L24 257.1 L28.8 258 L371.2 258 L376 257.1 L379.8 254.4 L382.1 250.4 L382.4 245.8 L382.4 303.8 L382.1 308.4 L379.8 312.4 L376 315.1 L371.2 316 L28.8 316 L24 315.1 L20.2 312.4 L17.9 308.4 L17.6 303.8 Z" fill="none" stroke="#6b300c" stroke-width="6" stroke-linejoin="round"/>
+<!-- sopra: formaggio gratinato e sugo -->
+<path d="M371.2 258 L376 257.1 L379.8 254.4 L382.1 250.4 L382.4 245.8 L361.6 86.2 L360.1 81.6 L357.1 77.6 L353.2 74.9 L348.8 74 L51.2 74 L46.8 74.9 L42.9 77.6 L39.9 81.6 L38.4 86.2 L17.6 245.8 L17.9 250.4 L20.2 254.4 L24 257.1 L28.8 258 Z" fill="url(#la-top)"/>
+<g clip-path="url(#la-ct)">
+<g fill="#c8381f" opacity="0.9">
+<path d="M65.7 129.2 Q79.3 115.2 99.7 118 Q123.5 115.2 133.7 129.2 Q116.7 143.2 99.7 141.8 Q72.5 143.2 65.7 129.2 Z"/>
+<path d="M176.5 115.4 Q192.5 103.4 216.5 105.8 Q244.5 103.4 256.5 115.4 Q236.5 127.4 216.5 126.2 Q184.5 127.4 176.5 115.4 Z"/>
+<path d="M275.1 147.6 Q287.1 133.6 305.1 136.4 Q326.1 133.6 335.1 147.6 Q320.1 161.6 305.1 160.2 Q281.1 161.6 275.1 147.6 Z"/>
+<path d="M118.4 184.4 Q133.6 168.4 156.4 171.6 Q183 168.4 194.4 184.4 Q175.4 200.4 156.4 198.8 Q126 200.4 118.4 184.4 Z"/>
+<path d="M226.1 207.4 Q240.5 192.4 262.1 195.4 Q287.3 192.4 298.1 207.4 Q280.1 222.4 262.1 220.9 Q233.3 222.4 226.1 207.4 Z"/>
+<path d="M49 216.6 Q59.4 204.6 75 207 Q93.2 204.6 101 216.6 Q88 228.6 75 227.4 Q54.2 228.6 49 216.6 Z"/>
+<path d="M323.6 223 Q331.6 213 343.6 215 Q357.6 213 363.6 223 Q353.6 233 343.6 232 Q327.6 233 323.6 223 Z"/>
+</g>
+<!-- macchie scure del forno -->
+<g fill="#9a4a18" opacity="0.75">
+<ellipse cx="226.5" cy="188.7" rx="5.2" ry="3.7"/>
+<ellipse cx="123.8" cy="140.6" rx="7.1" ry="3.8"/>
+<ellipse cx="343.8" cy="197.3" rx="4.5" ry="2.6"/>
+<ellipse cx="78.4" cy="93.1" rx="4.7" ry="3.7"/>
+<ellipse cx="71.6" cy="214.9" rx="7.2" ry="3.2"/>
+<ellipse cx="237.3" cy="160.3" rx="7.6" ry="3.1"/>
+<ellipse cx="74.2" cy="101.6" rx="8.4" ry="3.6"/>
+<ellipse cx="280" cy="93.5" rx="4.9" ry="2.7"/>
+<ellipse cx="265.4" cy="94.1" rx="5.8" ry="3.4"/>
+<ellipse cx="234.4" cy="110.7" rx="7.1" ry="2.2"/>
+<ellipse cx="253.4" cy="187.5" rx="5.9" ry="2.6"/>
+<ellipse cx="73.3" cy="204.9" rx="7.2" ry="2.4"/>
+<ellipse cx="181.1" cy="184" rx="5.8" ry="2.9"/>
+<ellipse cx="298.8" cy="165.9" rx="6.6" ry="2.7"/>
+<ellipse cx="69.1" cy="124.4" rx="6.6" ry="2.5"/>
+<ellipse cx="124.5" cy="163.7" rx="6.8" ry="3.2"/>
+</g>
+<!-- basilico -->
+<g fill="#3f8a2e" stroke="#21501a" stroke-width="2">
+<path d="M127.2 156.8 Q140.2 146.8 153.2 156.8 Q140.2 164.8 127.2 156.8 Z" transform="rotate(-25 140.2 156.8)"/>
+<path d="M235.3 170.6 Q248.3 160.6 261.3 170.6 Q248.3 178.6 235.3 170.6 Z" transform="rotate(30 248.3 170.6)"/>
+<path d="M277.5 109 Q290.5 99 303.5 109 Q290.5 117 277.5 109 Z" transform="rotate(10 290.5 109)"/>
+<path d="M78 195.4 Q91 185.4 104 195.4 Q91 203.4 78 195.4 Z" transform="rotate(60 91 195.4)"/>
+<path d="M196 228.6 Q209 218.6 222 228.6 Q209 236.6 196 228.6 Z" transform="rotate(-40 209 228.6)"/>
+</g>
+<ellipse cx="130" cy="111" rx="70" ry="13" transform="rotate(-6 130 111)" fill="#fff" opacity="0.4" filter="url(#la-b4)"/>
+<ellipse cx="108" cy="110" rx="18" ry="5" fill="#fff" opacity="0.8"/>
+</g>
+<path d="M371.2 258 L376 257.1 L379.8 254.4 L382.1 250.4 L382.4 245.8 L361.6 86.2 L360.1 81.6 L357.1 77.6 L353.2 74.9 L348.8 74 L51.2 74 L46.8 74.9 L42.9 77.6 L39.9 81.6 L38.4 86.2 L17.6 245.8 L17.9 250.4 L20.2 254.4 L24 257.1 L28.8 258 Z" fill="none" stroke="#6b300c" stroke-width="6" stroke-linejoin="round"/>
+</svg>

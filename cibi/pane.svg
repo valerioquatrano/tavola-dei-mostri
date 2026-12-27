@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+<!-- Pane in cassetta, fetta quadrata - vista dall'alto, un poco inclinata. Centro sopra: 200,180. Spessore 30. -->
+<defs>
+<linearGradient id="pa-crust" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d98a3e"/><stop offset="1" stop-color="#9a4f1a"/></linearGradient>
+<linearGradient id="pa-side" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a8581c"/><stop offset="1" stop-color="#6e3410"/></linearGradient>
+<radialGradient id="pa-crumb" cx="42%" cy="35%" r="70%"><stop offset="0" stop-color="#fffaea"/><stop offset="0.6" stop-color="#fbedc8"/><stop offset="1" stop-color="#efd59e"/></radialGradient>
+<filter id="pa-b4" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4"/></filter>
+</defs>
+<!-- spessore (crosta di lato) -->
+<path d="M44 269.2 L44.5 273.3 L46.7 277.1 L50.4 280.4 L55.5 282.9 L61.6 284.5 L68.2 285 L68.2 285 L331.8 285 L338.4 284.5 L344.5 282.9 L349.6 280.4 L353.3 277.1 L355.5 273.3 L356 269.2 L356 299.2 L355.5 303.3 L353.3 307.1 L349.6 310.4 L344.5 312.9 L338.4 314.5 L331.8 315 L68.2 315 L68.2 315 L61.6 314.5 L55.5 312.9 L50.4 310.4 L46.7 307.1 L44.5 303.3 L44 299.2 Z" fill="url(#pa-side)" stroke="#6b300c" stroke-width="6" stroke-linejoin="round"/>
+<!-- sopra: crosta -->
+<path d="M68.2 285 L331.8 285 L338.4 284.5 L344.5 282.9 L349.6 280.4 L353.3 277.1 L355.5 273.3 L356 269.2 L342.6 132.8 L345.7 120.8 L346.3 110.3 L344.5 101.1 L340.4 93.3 L333.9 86.8 L325.2 81.7 L314.1 78 L300.8 75.6 L285 74.6 L267 75 L251.5 75.3 L237.7 76.4 L225.7 78.2 L215.4 80.6 L206.9 83.7 L200 87.6 L193.1 83.7 L184.6 80.6 L174.3 78.2 L162.3 76.4 L148.5 75.3 L115 74.6 L99.2 75.6 L85.9 78 L74.8 81.7 L66.1 86.8 L59.6 93.3 L55.5 101.1 L53.7 110.3 L54.3 120.8 L57.4 132.8 L44 269.2 L44.5 273.3 L46.7 277.1 L50.4 280.4 L55.5 282.9 L61.6 284.5 L68.2 285 Z" fill="url(#pa-crust)" stroke="#6b300c" stroke-width="6" stroke-linejoin="round"/>
+<!-- sopra: mollica -->
+<path d="M90.3 270.3 L309.7 270.3 L315.2 269.8 L320.3 268.5 L324.5 266.4 L327.7 263.7 L329.6 260.5 L330 257.1 L320.5 142.4 L323.3 132.4 L324 123.5 L322.6 115.8 L319.2 109.2 L313.9 103.8 L306.5 99.5 L297.1 96.4 L285.8 94.4 L272.4 93.6 L257 93.9 L243.8 94.2 L232.1 95.1 L221.9 96.5 L213.1 98.6 L205.8 101.2 L200 104.5 L194.2 101.2 L186.9 98.6 L178.1 96.5 L167.9 95.1 L156.2 94.2 L127.6 93.6 L114.2 94.4 L102.9 96.4 L93.5 99.5 L86.1 103.8 L80.8 109.2 L77.4 115.8 L76 123.5 L76.7 132.4 L79.5 142.4 L70 257.1 L70.4 260.5 L72.3 263.7 L75.5 266.4 L79.7 268.5 L84.8 269.8 L90.3 270.3 Z" fill="url(#pa-crumb)" stroke="#c98d4c" stroke-width="3" stroke-linejoin="round"/>
+<!-- buchetti della mollica -->
+<g fill="#e6c98e" opacity="0.85">
+<ellipse cx="157.5" cy="167.4" rx="3.3" ry="2.1"/>
+<ellipse cx="243.5" cy="123.9" rx="2.6" ry="1.6"/>
+<ellipse cx="201" cy="186.9" rx="4.9" ry="2.6"/>
+<ellipse cx="172.2" cy="213.5" rx="3.6" ry="1.9"/>
+<ellipse cx="101.5" cy="158.6" rx="3" ry="2"/>
+<ellipse cx="122.8" cy="203.3" rx="4.5" ry="2.4"/>
+<ellipse cx="271.2" cy="138.4" rx="3.2" ry="1.6"/>
+<ellipse cx="174.4" cy="204.7" rx="5" ry="1.7"/>
+<ellipse cx="244.7" cy="184.7" rx="3.6" ry="1.7"/>
+<ellipse cx="148.1" cy="249.3" rx="4.9" ry="1.8"/>
+<ellipse cx="293.2" cy="144.2" rx="3.2" ry="3"/>
+<ellipse cx="154.2" cy="165.9" rx="3.3" ry="2.2"/>
+<ellipse cx="209.8" cy="207.6" rx="4.6" ry="2.1"/>
+<ellipse cx="150" cy="155" rx="5" ry="1.7"/>
+<ellipse cx="268.1" cy="182.6" rx="3" ry="2.2"/>
+<ellipse cx="271.6" cy="184.3" rx="4.8" ry="2.7"/>
+<ellipse cx="234.5" cy="152" rx="4.4" ry="2.7"/>
+<ellipse cx="275.2" cy="120" rx="5.4" ry="1.8"/>
+<ellipse cx="302.3" cy="233.1" rx="3" ry="2.4"/>
+<ellipse cx="224.6" cy="163.2" rx="4.8" ry="1.6"/>
+<ellipse cx="114.9" cy="231.8" rx="3.3" ry="2.1"/>
+<ellipse cx="91.1" cy="199.4" rx="3.4" ry="1.7"/>
+<ellipse cx="273" cy="193.7" rx="3.3" ry="2.9"/>
+<ellipse cx="122.3" cy="141.2" rx="2.9" ry="2.7"/>
+<ellipse cx="115.6" cy="176" rx="3.6" ry="2.6"/>
+<ellipse cx="119.5" cy="129.2" rx="4.7" ry="1.7"/>
+<ellipse cx="147.6" cy="200.1" rx="2.8" ry="2.7"/>
+<ellipse cx="272.6" cy="156.6" rx="3.7" ry="2.6"/>
+<ellipse cx="253" cy="206.8" rx="3.5" ry="1.8"/>
+<ellipse cx="150.7" cy="196.8" rx="3.3" ry="1.9"/>
+<ellipse cx="175.3" cy="202.3" rx="3.2" ry="2.4"/>
+<ellipse cx="228.6" cy="166.9" rx="3.3" ry="2.9"/>
+<ellipse cx="150.4" cy="145.6" rx="2.9" ry="2.6"/>
+<ellipse cx="133.5" cy="234.3" rx="3" ry="2.3"/>
+</g>
+<!-- luce -->
+<ellipse cx="140" cy="125" rx="55" ry="14" transform="rotate(-12 140 125)" fill="#fff" opacity="0.5" filter="url(#pa-b4)"/>
+<path d="M55.4 121.8 L55.5 112 L57.8 103.4 L62.3 96 L68.8 89.7 L77.4 84.6 L88.2 80.7 L101 78 L115.9 76.4 L133 76" fill="none" stroke="#ffd9a0" stroke-width="4" stroke-linecap="round" opacity="0.8"/>
+</svg>

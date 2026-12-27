@@ -620,7 +620,7 @@ function disegna(){mano();g.save();if(scossa>.5)g.translate((Math.random()-.5)*s
  for(const b of botti)disegnaBotto(b);
  if(sponde){const q=sponde;g.lineCap='round';for(const x of[q.x0-30,q.x1+30]){const h=(T*.9%1)*(q.y1-q.y0-40);for(const[c,w]of[['#4a2a10',15],['#ffd91f',9]]){g.strokeStyle=c;g.lineWidth=w;g.beginPath();g.moveTo(x-14,q.y0+h);g.lineTo(x,q.y0+h+18);g.lineTo(x+14,q.y0+h);g.stroke();}}}
  if(linea){g.lineCap='round';g.strokeStyle='rgba(255,255,255,.9)';g.lineWidth=10;g.shadowColor='#fff3a8';g.shadowBlur=22;g.beginPath();g.moveTo(...linea[0]);g.lineTo(...linea[1]);g.stroke();g.shadowBlur=0;}
- if(coltelloP){coltello(coltelloP.x,coltelloP.y,coltelloP.a);}else if((attivo||sponde)&&!drag&&!lvl().drag)coltello(930,660,2.76);
+ if(coltelloP){coltello(coltelloP.x,coltelloP.y,coltelloP.a);}
  if(freccia)frecciaSu(freccia.x,freccia.y);
  if(segno){g.globalAlpha=segnoA;segnaX(640,218,segno==='v');g.globalAlpha=1;}
  g.restore();comandi();}
